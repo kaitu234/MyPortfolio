@@ -5,6 +5,7 @@
 !/index.html
 !/en.html
 !/work/
+!/certs/
 # trong work/ chỉ giữ 2 trang case-study
 /work/*
 !/work/closeup-diagnosis.html
